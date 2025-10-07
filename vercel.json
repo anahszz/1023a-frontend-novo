@@ -1,0 +1,5 @@
+{
+    "rewrites":[
+        {"source":"/api/:path*","destination":"https://one023a-backend-novo-5lvv.onrender.com/:path*"}
+    ]
+}
